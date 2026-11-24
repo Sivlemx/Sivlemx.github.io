@@ -30,25 +30,31 @@
     <link rel="preconnect" href="https://formspree.io">
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
     <link rel="dns-prefetch" href="https://formspree.io">
+    <link rel="preconnect" href="https://assets.calendly.com">
+    <link rel="dns-prefetch" href="https://calendly.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap">
 
     <!-- SEO -->
     <meta name="description" content="Direct contact, academic profiles, and networks of Javier Villanueva‑Valle.">
-    <link rel="canonical" href="https://sivlemx.github.io/en/contacto.html">
-    <link rel="alternate" hreflang="es" href="https://sivlemx.github.io/contacto.html">
-    <link rel="alternate" hreflang="en" href="https://sivlemx.github.io/en/contacto.html">
+    <link rel="canonical" href="https://javiervillanuevavalle.org/en/contacto.html">
+    <link rel="alternate" hreflang="es" href="https://javiervillanuevavalle.org/contacto.html">
+    <link rel="alternate" hreflang="en" href="https://javiervillanuevavalle.org/en/contacto.html">
     <meta name="robots" content="index, follow">
 
     <!-- Open Graph / Web Page -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Contact - Javier Villanueva-Valle">
     <meta property="og:description" content="Write to me: academic collaboration, research, and projects.">
-    <meta property="og:image" content="https://sivlemx.github.io/assets/img/Inicio-full.webp">
-    <meta property="og:url" content="https://sivlemx.github.io/en/contacto.html">
+    <meta property="og:image" content="https://javiervillanuevavalle.org/assets/img/Inicio-full.webp">
+    <meta property="og:url" content="https://javiervillanuevavalle.org/en/contacto.html">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Contact - Javier Villanueva-Valle">
     <meta name="twitter:description" content="Write to me: academic collaboration, research, and projects.">
-    <meta name="twitter:image" content="https://sivlemx.github.io/assets/img/Inicio-full.webp">
+    <meta name="twitter:image" content="https://javiervillanuevavalle.org/assets/img/Inicio-full.webp">
     <meta name="theme-color" content="#0f172a">
+    <meta name="color-scheme" content="light dark">
 
     <link rel="stylesheet" href="../styles.css">
 </head>
@@ -65,12 +71,10 @@
                 <li><a href="trayectoria.html">Career</a></li>
                 <li><a href="curso-python.html">Python Course</a></li>
                 <li><a href="contacto.html" aria-current="page">Contact</a></li>
-      </ul>
-      <div class="lang-switcher">
-        <a href="../contacto.html" lang="es" hreflang="es">ES</a><strong>EN</strong>
-      </div>
-
             </ul>
+            <div class="lang-switcher">
+                <a href="../contacto.html" lang="es" hreflang="es">ES</a><strong>EN</strong>
+            </div>
         </nav>
         <main id="main-content">
             <header>
@@ -93,11 +97,11 @@
                     <li><a href="https://github.com/Sivlemx" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                 </ul>
 
-                <h2>Contact Form</h2>
+                <h2 id="formulario">Contact Form</h2>
                 <form action="https://formspree.io/f/movlowke" method="POST" class="contact-form" id="contactForm"
                     autocomplete="on">
                     <!-- Formspree configuration -->
-                    <input type="hidden" name="_subject" value="New message from jvv.mx (EN)">
+                    <input type="hidden" name="_subject" value="New message from javiervillanuevavalle.org (EN)">
                     <input type="hidden" name="_template" value="box">
                     <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
                     <!-- Redirect to thank you page -->
@@ -114,7 +118,7 @@
                     <textarea id="message" name="message" aria-required="true" rows="5"
                         placeholder="Write your message here..." required></textarea>
 
-                    <div>
+                    <div class="form-check">
                         <input type="checkbox" id="privacy" name="privacy" required>
                         <label for="privacy">I accept the privacy policy and that my data will be used to contact
                             me.</label>
@@ -127,6 +131,23 @@
                 </form>
                 <div id="formStatus" role="status" aria-live="polite"></div>
                 <p class="form-note">All inquiries will be answered via this form.</p>
+            </section>
+
+            <section id="agenda" aria-labelledby="agenda-titulo">
+                <h2 id="agenda-titulo">Book a conversation</h2>
+                <p>If you'd like to talk about research, co-authorship, teaching or curriculum design, pick a time
+                    below. Meetings are held on Google Meet and last 45 minutes. (The booking page is in Spanish.)</p>
+
+                <div class="calendly-inline-widget" data-url="https://calendly.com/javiercito/cafecito-con-javiercito?hide_gdpr_banner=1"></div>
+                <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+                <noscript>
+                    <p><a href="https://calendly.com/javiercito/cafecito-con-javiercito">Open the booking page on Calendly</a></p>
+                </noscript>
+
+                <p class="form-note">Are you an attorney or institution seeking a forensic psychological evaluation?
+                    Email me at <a href="mailto:javier830409@gmail.com">javier830409@gmail.com</a>. For confidentiality, please do not include names or
+                    identifying details of the people involved in your first message.</p>
             </section>
         </main>
     </div>

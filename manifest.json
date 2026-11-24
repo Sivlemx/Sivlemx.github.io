@@ -4,8 +4,8 @@
   "description": "Investigador en Neurociencias de la Conducta. Psicopatología, etología humana y ciencia de datos.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#fafafa",
-  "theme_color": "#0a3d62",
+  "background_color": "#f8f9fa",
+  "theme_color": "#0f172a",
   "orientation": "portrait-primary",
   "icons": [
     {
@@ -36,7 +36,10 @@
       "purpose": "any maskable"
     }
   ],
-  "categories": ["education", "science"],
+  "categories": [
+    "education",
+    "science"
+  ],
   "lang": "es-MX",
   "dir": "ltr"
 }

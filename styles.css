@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
-
 /* ========= PALETA ========= */
 :root {
   --color-principal: #0d1b2a;
@@ -377,13 +375,10 @@ button:active,
 
 .inicio-img {
   width: 100%;
-  max-width: 440px;
+  height: auto;
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-lg);
-  margin-left: auto;
   transition: var(--transition);
-  object-fit: cover;
-  aspect-ratio: 1/1; 
 }
 
 .inicio-img:hover {
@@ -428,17 +423,6 @@ ul li {
   transform: translateY(-4px);
   box-shadow: var(--shadow-md);
   border-color: rgba(0, 180, 216, 0.3);
-}
-
-.pub-list {
-  padding-left: 1.1rem
-}
-
-.pub-actions {
-  display: flex;
-  gap: .8rem;
-  flex-wrap: wrap;
-  margin: .8rem 0 0;
 }
 
 /* ========= INVESTIGACIÓN ========= */
@@ -576,7 +560,7 @@ ul li {
   outline: none
 }
 
-.contact-form div {
+.contact-form .form-check {
   display: flex;
   align-items: center;
   gap: .7rem;
@@ -944,5 +928,100 @@ select:focus-visible {
   }
   .checkmark-wrapper {
     background: rgba(16, 185, 129, 0.15);
+  }
+}
+
+/* ========= AGENDA (Calendly) ========= */
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: .5rem;
+}
+
+.calendly-inline-widget {
+  min-width: 320px;
+  height: 720px;
+  margin: 1rem 0 .5rem;
+}
+
+/* En pantallas estrechas el widget necesita mas alto para no recortar el calendario. */
+@media (max-width: 640px) {
+  .calendly-inline-widget {
+    height: 1040px;
+  }
+}
+
+/* ========= DESTINOS DE ANCLA ========= */
+/* La navegacion es sticky y su altura cambia con el ancho (medido en el sitio:
+   ~132px en una fila, ~198px al pasar a columna, ~294px en movil estrecho).
+   Sin este margen, el titulo del ancla queda tapado al saltar. */
+:root {
+  --nav-offset: 9rem;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --nav-offset: 20rem;
+  }
+}
+
+@media (max-width: 360px) {
+  :root {
+    --nav-offset: 26rem;
+  }
+}
+
+h1[id],
+h2[id],
+h3[id],
+section[id],
+.publication[id] {
+  scroll-margin-top: var(--nav-offset);
+}
+
+/* ========= MOVIMIENTO REDUCIDO ========= */
+/* Respeta la preferencia del sistema: sin animaciones ni desplazamientos. */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* El brillo del boton del CV se repite en bucle: se desactiva por completo. */
+  .btn-premium::after {
+    display: none;
+  }
+
+  /* Los estados finales deben quedar visibles sin animacion. */
+  .success-card,
+  .checkmark-wrapper {
+    opacity: 1;
+    transform: none;
+  }
+
+  .checkmark-icon {
+    stroke-dashoffset: 0;
+  }
+
+  /* Sin desplazamientos al pasar el cursor. */
+  .inicio-img:hover,
+  .publication:hover,
+  .research-topic:hover,
+  .timeline-item:hover,
+  .social-links a:hover,
+  button:hover,
+  .boton-descarga:hover,
+  .btn:hover,
+  .btn-premium:hover,
+  .boton-secundario:hover,
+  .btn-sec:hover {
+    transform: none;
   }
 }

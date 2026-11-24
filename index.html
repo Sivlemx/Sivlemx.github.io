@@ -25,32 +25,36 @@
   <link rel="icon" type="image/png" sizes="512x512" href="android-chrome-512.png">
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#0f172a">
+  <meta name="color-scheme" content="light dark">
 
   <!-- Preconnect para dominios externos -->
   <link rel="preconnect" href="https://www.googletagmanager.com">
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap">
 
   <!-- Básicos -->
   <meta name="description"
     content="Investigador en Neurociencias de la Conducta. Psicopatología, etología humana y ciencia de datos.">
-  <link rel="canonical" href="https://sivlemx.github.io/index.html">
-  <link rel="alternate" hreflang="es" href="https://sivlemx.github.io/index.html">
-  <link rel="alternate" hreflang="en" href="https://sivlemx.github.io/en/index.html">
+  <link rel="canonical" href="https://javiervillanuevavalle.org/">
+  <link rel="alternate" hreflang="es" href="https://javiervillanuevavalle.org/">
+  <link rel="alternate" hreflang="en" href="https://javiervillanuevavalle.org/en/">
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Javier Villanueva-Valle">
   <meta property="og:description"
     content="Neurociencias de la Conducta · Psicopatología · Datos. Exploro lo que se revela entre líneas en la experiencia emocional.">
-  <meta property="og:image" content="https://sivlemx.github.io/assets/img/Inicio-full.webp">
-  <meta property="og:url" content="https://sivlemx.github.io/">
-  <meta property="og:locale" content="es_ES">
+  <meta property="og:image" content="https://javiervillanuevavalle.org/assets/img/Inicio-full.webp">
+  <meta property="og:url" content="https://javiervillanuevavalle.org/">
+  <meta property="og:locale" content="es_MX">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Javier Villanueva-Valle">
   <meta name="twitter:description" content="Investigador en Neurociencias de la Conducta.">
-  <meta name="twitter:image" content="https://sivlemx.github.io/assets/img/Inicio-full.webp">
+  <meta name="twitter:image" content="https://javiervillanuevavalle.org/assets/img/Inicio-full.webp">
 
   <!-- Datos estructurados -->
   <script type="application/ld+json">
@@ -59,7 +63,7 @@
       "@type":"Person",
       "name":"Javier Villanueva-Valle",
       "jobTitle":"Investigador en Neurociencias de la Conducta",
-      "url":"https://sivlemx.github.io/",
+      "url":"https://javiervillanuevavalle.org/",
       "sameAs":[
         "https://orcid.org/0000-0002-5314-2614",
         "https://www.researchgate.net/profile/Javier-Villanueva-Valle",
@@ -69,14 +73,11 @@
      </script>
 
   <!-- Preload + stylesheet -->
-  <link rel="preload" href="styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript>
-    <link rel="stylesheet" href="styles.css">
-  </noscript>
+  <link rel="stylesheet" href="styles.css">
 
-  <!-- Pon esto en el <head>, debajo del preload del CSS -->
+  <!-- Preload de imagen principal -->
   <link rel="preload" as="image" href="assets/img/Inicio-full.webp" imagesrcset="assets/img/Inicio-full.webp"
-    imagesizes="(max-width: 1024px) 100vw, 960px" type="image/webp">
+    imagesizes="(max-width: 880px) 100vw, 420px" type="image/webp">
 
 </head>
 
@@ -112,16 +113,18 @@
             reducirla. Por ejemplo, al analizar la voz de una persona, no clasifico su emoción en una etiqueta, sino que
             mapeo la tensión entre lo que dice y lo que expresa dentro del contexto de la salud mental.
           </p>
-          <a href="semblanza.html">Descubre más sobre mi trabajo...</a>
+          <div class="hero-actions">
+            <a class="btn" href="contacto.html#agenda">Agenda una conversación</a>
+            <a href="semblanza.html">Descubre más sobre mi trabajo...</a>
+          </div>
         </div>
         <div>
           <picture>
             <!-- WebP primero -->
-            <source srcset="assets/img/Inicio-full.webp" type="image/webp" sizes="(max-width: 1024px) 100vw, 960px">
+            <source srcset="assets/img/Inicio-full.webp" type="image/webp" sizes="(max-width: 880px) 100vw, 420px">
             <!-- Fallback JPEG/PNG -->
-            <img src="assets/img/javier-hero.jpg" alt="Javier Villanueva-Valle presentando en congreso" width="960"
-              height="540" loading="eager" decoding="async" fetchpriority="high"
-              style="max-width:100%;height:auto;border-radius:12px;">
+            <img src="assets/img/javier-hero.jpg" alt="Javier Villanueva-Valle presentando en congreso" width="590"
+              height="590" loading="eager" decoding="async" fetchpriority="high" class="inicio-img">
           </picture>
         </div>
       </header>

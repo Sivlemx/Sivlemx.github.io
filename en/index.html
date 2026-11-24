@@ -25,32 +25,36 @@
   <link rel="icon" type="image/png" sizes="512x512" href="../android-chrome-512.png">
   <link rel="manifest" href="../manifest.json">
   <meta name="theme-color" content="#0f172a">
+  <meta name="color-scheme" content="light dark">
 
   <!-- Preconnect for external domains -->
   <link rel="preconnect" href="https://www.googletagmanager.com">
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap">
 
   <!-- Basics -->
   <meta name="description"
     content="Researcher in Behavioral Neuroscience. Psychopathology, human ethology, and data science.">
-  <link rel="canonical" href="https://sivlemx.github.io/en/index.html">
-  <link rel="alternate" hreflang="es" href="https://sivlemx.github.io/index.html">
-  <link rel="alternate" hreflang="en" href="https://sivlemx.github.io/en/index.html">
+  <link rel="canonical" href="https://javiervillanuevavalle.org/en/">
+  <link rel="alternate" hreflang="es" href="https://javiervillanuevavalle.org/">
+  <link rel="alternate" hreflang="en" href="https://javiervillanuevavalle.org/en/">
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Javier Villanueva-Valle">
   <meta property="og:description"
     content="Behavioral Neuroscience · Psychopathology · Data. Exploring what is revealed between the lines in emotional experience.">
-  <meta property="og:image" content="https://sivlemx.github.io/assets/img/Inicio-full.webp">
-  <meta property="og:url" content="https://sivlemx.github.io/en/">
+  <meta property="og:image" content="https://javiervillanuevavalle.org/assets/img/Inicio-full.webp">
+  <meta property="og:url" content="https://javiervillanuevavalle.org/en/">
   <meta property="og:locale" content="en_US">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Javier Villanueva-Valle">
   <meta name="twitter:description" content="Researcher in Behavioral Neuroscience.">
-  <meta name="twitter:image" content="https://sivlemx.github.io/assets/img/Inicio-full.webp">
+  <meta name="twitter:image" content="https://javiervillanuevavalle.org/assets/img/Inicio-full.webp">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -59,7 +63,7 @@
       "@type":"Person",
       "name":"Javier Villanueva-Valle",
       "jobTitle":"Researcher in Behavioral Neuroscience",
-      "url":"https://sivlemx.github.io/en/",
+      "url":"https://javiervillanuevavalle.org/en/",
       "sameAs":[
         "https://orcid.org/0000-0002-5314-2614",
         "https://www.researchgate.net/profile/Javier-Villanueva-Valle",
@@ -69,14 +73,11 @@
      </script>
 
   <!-- Preload + stylesheet -->
-  <link rel="preload" href="../styles.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript>
-    <link rel="stylesheet" href="../styles.css">
-  </noscript>
+  <link rel="stylesheet" href="../styles.css">
 
   <!-- Preload Hero Image -->
   <link rel="preload" as="image" href="../assets/img/Inicio-full.webp" imagesrcset="../assets/img/Inicio-full.webp"
-    imagesizes="(max-width: 1024px) 100vw, 960px" type="image/webp">
+    imagesizes="(max-width: 880px) 100vw, 420px" type="image/webp">
 
 </head>
 
@@ -96,8 +97,6 @@
       <div class="lang-switcher">
         <a href="../index.html" lang="es" hreflang="es">ES</a><strong>EN</strong>
       </div>
-
-      </ul>
     </nav>
 
     <main id="main-content">
@@ -114,16 +113,18 @@
             For instance, when I analyze a person's voice, I don't reduce their emotion to a single label — I map
             the tension between what they say and what they express, within the context of mental health.
           </p>
-          <a href="semblanza.html">Discover more about my work...</a>
+          <div class="hero-actions">
+            <a class="btn" href="contacto.html#agenda">Book a conversation</a>
+            <a href="semblanza.html">Discover more about my work...</a>
+          </div>
         </div>
         <div>
           <picture>
             <!-- WebP first -->
-            <source srcset="../assets/img/Inicio-full.webp" type="image/webp" sizes="(max-width: 1024px) 100vw, 960px">
+            <source srcset="../assets/img/Inicio-full.webp" type="image/webp" sizes="(max-width: 880px) 100vw, 420px">
             <!-- Fallback JPEG/PNG -->
-            <img src="../assets/img/javier-hero.jpg" alt="Javier Villanueva-Valle presenting at a congress" width="960"
-              height="540" loading="eager" decoding="async" fetchpriority="high"
-              style="max-width:100%;height:auto;border-radius:12px;">
+            <img src="../assets/img/javier-hero.jpg" alt="Javier Villanueva-Valle presenting at a congress" width="590"
+              height="590" loading="eager" decoding="async" fetchpriority="high" class="inicio-img">
           </picture>
         </div>
       </header>
