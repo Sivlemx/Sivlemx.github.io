@@ -124,6 +124,8 @@ nav li {
 
 @media (max-width: 768px) {
   nav {
+    position: static;
+    margin-top: 1rem;
     flex-direction: column;
     align-items: stretch;
     border-radius: var(--radius-lg);
@@ -954,22 +956,16 @@ select:focus-visible {
 }
 
 /* ========= DESTINOS DE ANCLA ========= */
-/* La navegacion es sticky y su altura cambia con el ancho (medido en el sitio:
-   ~132px en una fila, ~198px al pasar a columna, ~294px en movil estrecho).
-   Sin este margen, el titulo del ancla queda tapado al saltar. */
+/* En escritorio la navegacion es sticky (~132px en una fila): sin este margen,
+   el titulo del ancla queda tapado al saltar. En movil (<=768px) la navegacion
+   se desplaza con la pagina, asi que basta un margen pequeno. */
 :root {
   --nav-offset: 9rem;
 }
 
 @media (max-width: 768px) {
   :root {
-    --nav-offset: 20rem;
-  }
-}
-
-@media (max-width: 360px) {
-  :root {
-    --nav-offset: 26rem;
+    --nav-offset: 1rem;
   }
 }
 
